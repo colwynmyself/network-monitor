@@ -396,7 +396,7 @@
           "format": "time_series",
           "interval": "",
           "intervalFactor": 1,
-          "legendFormat": "{{instance}}",
+          "legendFormat": "{{humanname}}",
           "refId": "A"
         }
       ],
@@ -493,10 +493,10 @@
       "targets": [
         {
           "datasource": "prometheus",
-          "expr": "sum(probe_http_duration_seconds) by (instance)",
+          "expr": "sum(probe_http_duration_seconds) by (humanname)",
           "format": "time_series",
           "intervalFactor": 1,
-          "legendFormat": "{{instance}}",
+          "legendFormat": "{{humanname}}",
           "refId": "A"
         }
       ],
@@ -589,7 +589,7 @@
           "expr": "speedtest_jitter_latency_milliseconds{}\n",
           "format": "time_series",
           "intervalFactor": 1,
-          "legendFormat": "{{instance}}",
+          "legendFormat": "{{humanname}}",
           "range": true,
           "refId": "A"
         }
@@ -680,10 +680,10 @@
         {
           "datasource": "prometheus",
           "editorMode": "code",
-          "expr": "sum(probe_http_duration_seconds{phase=\"connect\"}) by (instance)",
+          "expr": "sum(probe_http_duration_seconds{phase=\"connect\"}) by (humanname)",
           "format": "time_series",
           "intervalFactor": 1,
-          "legendFormat": "{{instance}}",
+          "legendFormat": "{{humanname}}",
           "range": true,
           "refId": "A"
         }
@@ -774,10 +774,10 @@
         {
           "datasource": "prometheus",
           "editorMode": "code",
-          "expr": "sum(probe_http_duration_seconds{phase=\"processing\"}) by (instance)",
+          "expr": "sum(probe_http_duration_seconds{phase=\"processing\"}) by (humanname)",
           "format": "time_series",
           "intervalFactor": 1,
-          "legendFormat": "{{instance}}",
+          "legendFormat": "{{humanname}}",
           "range": true,
           "refId": "A"
         }
@@ -868,10 +868,10 @@
         {
           "datasource": "prometheus",
           "editorMode": "code",
-          "expr": "sum(probe_http_duration_seconds{phase=\"resolve\"}) by (instance)",
+          "expr": "sum(probe_http_duration_seconds{phase=\"resolve\"}) by (humanname)",
           "format": "time_series",
           "intervalFactor": 1,
-          "legendFormat": "{{instance}}",
+          "legendFormat": "{{humanname}}",
           "range": true,
           "refId": "A"
         }
@@ -962,10 +962,10 @@
         {
           "datasource": "prometheus",
           "editorMode": "code",
-          "expr": "sum(probe_http_duration_seconds{phase=\"tls\"}) by (instance)",
+          "expr": "sum(probe_http_duration_seconds{phase=\"tls\"}) by (humanname)",
           "format": "time_series",
           "intervalFactor": 1,
-          "legendFormat": "{{instance}}",
+          "legendFormat": "{{humanname}}",
           "range": true,
           "refId": "A"
         }
@@ -1056,10 +1056,10 @@
         {
           "datasource": "prometheus",
           "editorMode": "code",
-          "expr": "sum(probe_http_duration_seconds{phase=\"transfer\"}) by (instance)",
+          "expr": "sum(probe_http_duration_seconds{phase=\"transfer\"}) by (humanname)",
           "format": "time_series",
           "intervalFactor": 1,
-          "legendFormat": "{{instance}}",
+          "legendFormat": "{{humanname}}",
           "range": true,
           "refId": "A"
         }
