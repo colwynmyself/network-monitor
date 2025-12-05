@@ -15,6 +15,7 @@ services:
     ports:
       - 9090:9090
     links:
+      - ping:ping
       - speedtest:speedtest
 
   grafana:
@@ -41,6 +42,21 @@ services:
       - 9798
     ports:
       - 9798:9798
+
+  ping:
+    image: prom/blackbox-exporter:latest
+    restart: always
+    volumes:
+      - /etc/localtime:/etc/localtime:ro
+      - ./blackbox/config:/config
+    expose:
+      - 9115
+    ports:
+      - 9115:9115
+    tty: true
+    stdin_open: true
+    command:
+      - '--config.file=/config/blackbox.yml'
 
 volumes:
   prometheus_data:
